@@ -1,0 +1,69 @@
+.faq-list {
+    display: grid;
+    gap: var(--space-0);
+    border-top: var(--border-1) solid var(--color-outline-variant);
+}
+
+.faq-item {
+    padding-block: var(--space-5);
+    border-bottom: var(--border-1) solid var(--color-outline-variant);
+    background: transparent;
+
+    & .faq-item__question {
+        margin-bottom: var(--space-3);
+        font-size: var(--fs-title-sm);
+    }
+}
+
+.info-list {
+    display: grid;
+    gap: var(--space-4);
+    padding-left: 0;
+    list-style: none;
+
+    & .info-list__item {
+        padding: var(--space-4);
+        border: var(--border-1) solid var(--color-outline-variant);
+        border-radius: var(--radius-lg);
+        background: var(--color-surface-container-low);
+    }
+
+    & .info-list__label {
+        display: block;
+        margin-bottom: var(--space-2);
+        font-size: var(--fs-label-md);
+        font-weight: var(--fw-bold);
+        text-transform: uppercase;
+    }
+
+    & .info-list__value {
+        color: var(--color-on-surface);
+    }
+}
+
+.page-tabs {
+
+    &.page-tabs--support:not(:has(.tab-panel:target)) .tab-nav__link--faq,
+    &.page-tabs--support:has(#faq:target) .tab-nav__link--faq,
+    &.page-tabs--support:has(#installation-setup:target) .tab-nav__link--installation-setup,
+    &.page-tabs--support:has(#pricing:target) .tab-nav__link--pricing,
+    &.page-tabs--support:has(#terms-privacy:target) .tab-nav__link--terms-privacy,
+    &.page-tabs--support:has(#terms-and-conditions:target) .tab-nav__link--terms-privacy,
+    &.page-tabs--support:has(#data-privacy:target) .tab-nav__link--terms-privacy,
+    &.page-tabs--support:has(#contact:target) .tab-nav__link--contact {
+        background: var(--color-primary-container);
+        color: var(--color-on-primary-container);
+        border-color: var(--color-primary-container);
+        box-shadow: none;
+    }
+
+    &.page-tabs--support .tab-panels:has(#terms-and-conditions:target)>.tab-panel,
+    &.page-tabs--support .tab-panels:has(#data-privacy:target)>.tab-panel {
+        display: none;
+    }
+
+    &.page-tabs--support .tab-panels:has(#terms-and-conditions:target)>#terms-privacy,
+    &.page-tabs--support .tab-panels:has(#data-privacy:target)>#terms-privacy {
+        display: grid;
+    }
+}

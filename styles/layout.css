@@ -1,0 +1,123 @@
+/* ========================================
+   LAYOUT
+======================================== */
+
+.container {
+    width: min(100% - (var(--space-6) * 2), var(--container-lg));
+    margin-inline: auto;
+}
+
+.section {
+    padding-block: var(--section-padding-y);
+    padding-inline: var(--section-padding-x);
+}
+
+.page-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.page-main {
+    flex: 1;
+}
+
+/* ========================================
+   SPACING
+======================================== */
+
+.stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+}
+
+.flow>*+* {
+    margin-top: var(--space-6);
+}
+
+/* ========================================
+   FLEX
+======================================== */
+
+.cluster {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+}
+
+.cluster-between {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* ========================================
+   GRID
+======================================== */
+
+.grid {
+    display: grid;
+    gap: var(--space-6);
+}
+
+.grid-2 {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-3 {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.auto-grid {
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.split {
+    display: grid;
+    gap: var(--space-8);
+    align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 64rem) {
+
+    .grid-3,
+    .split {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding-inline: var(--space-6);
+    }
+}
+
+@media (max-width: 48rem) {
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: min(100% - (var(--space-4) * 2), 100%);
+    }
+
+    .section {
+        padding-block: var(--space-12);
+        padding-inline: var(--space-4);
+    }
+
+}

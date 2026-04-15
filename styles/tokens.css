@@ -1,0 +1,240 @@
+:root {
+    /* ========================================
+     FONT
+    ======================================== */
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Source Sans Pro", sans-serif;
+
+    /* ========================================
+     SOURCE PALETTE
+    ======================================== */
+    --blue-900: #02182e;
+    /* Maastricht */
+    --blue-800: #022f56;
+    /* Prussian */
+    --blue-600: #488db4;
+    /* Steel */
+    --blue-400: #85c4e4;
+    /* Sky */
+    --blue-200: #ccdee4;
+    /* Spiro */
+
+    --red-900: #4e1013;
+    --red-800: #7d1c22;
+    --red-600: #c23942;
+    --red-400: #ea9399;
+    --red-200: #f7d3d6;
+
+    --violet-900: #2f2049;
+    --violet-800: #4f3575;
+    --violet-600: #7555a3;
+    --violet-400: #b69ad8;
+    --violet-200: #e6dcf2;
+
+    /* ========================================
+     NEUTRALS (derived)
+    ======================================== */
+    --white: #ffffff;
+    --black: #000000;
+
+    --gray-100: #f8fbfc;
+    --gray-200: #edf4f6;
+    --gray-300: #dbe7eb;
+    --gray-400: #ccd9de;
+    --gray-500: #aebdc4;
+    --gray-600: #8698a1;
+    --gray-700: #52626b;
+    --gray-800: #25343c;
+    --gray-900: #0f1c23;
+
+    /* ========================================
+     SEMANTIC COLORS
+    ======================================== */
+    --color-primary: var(--blue-800);
+    --color-on-primary: var(--white);
+    --color-primary-container: var(--blue-200);
+    --color-on-primary-container: var(--blue-900);
+
+    --color-secondary: var(--blue-600);
+    --color-on-secondary: var(--blue-900);
+    --color-secondary-container: var(--blue-200);
+    --color-on-secondary-container: var(--blue-900);
+
+    --color-tertiary: var(--violet-800);
+    --color-on-tertiary: var(--white);
+    --color-tertiary-container: var(--violet-200);
+    --color-on-tertiary-container: var(--violet-900);
+
+    --color-error: var(--red-800);
+    --color-on-error: var(--white);
+    --color-error-container: var(--red-200);
+    --color-on-error-container: var(--red-900);
+
+    --color-primary-fixed: var(--blue-400);
+    --color-primary-fixed-dim: var(--blue-600);
+    --color-on-primary-fixed: var(--blue-900);
+    --color-on-primary-fixed-variant: var(--blue-800);
+
+    --color-secondary-fixed: var(--blue-200);
+    --color-secondary-fixed-dim: var(--blue-400);
+    --color-on-secondary-fixed: var(--blue-900);
+    --color-on-secondary-fixed-variant: var(--blue-800);
+
+    --color-tertiary-fixed: var(--violet-400);
+    --color-tertiary-fixed-dim: var(--violet-600);
+    --color-on-tertiary-fixed: var(--violet-900);
+    --color-on-tertiary-fixed-variant: var(--violet-800);
+
+    --color-surface: var(--gray-100);
+    --color-surface-dim: var(--gray-300);
+    --color-surface-variant: var(--gray-400);
+    --color-surface-bright: var(--white);
+
+    --color-surface-container-lowest: var(--white);
+    --color-surface-container-low: var(--gray-100);
+    --color-surface-container: var(--gray-200);
+    --color-surface-container-high: var(--gray-300);
+    --color-surface-container-highest: var(--gray-400);
+
+    --color-on-surface: var(--gray-900);
+    --color-on-surface-variant: var(--gray-700);
+
+    --color-outline: var(--gray-600);
+    --color-outline-variant: var(--gray-500);
+
+    --color-inverse-surface: var(--gray-800);
+    --color-inverse-on-surface: var(--white);
+    --color-inverse-primary: var(--blue-400);
+    --color-on-dark: var(--white);
+
+    --color-top-surface: var(--blue-900);
+    --color-top-surface-accent: var(--blue-800);
+    --color-on-top-surface: var(--white);
+    --color-on-top-surface-muted: var(--blue-200);
+    --color-top-surface-border: rgba(133, 196, 228, 0.2);
+    --color-top-surface-raised: rgba(255, 255, 255, 0.08);
+    --color-top-surface-tint: rgba(2, 24, 46, 0.08);
+
+    --color-primary-contrast: var(--white);
+    --color-on-primary-contrast: var(--blue-900);
+    --color-secondary-contrast: var(--blue-200);
+    --color-on-secondary-contrast: var(--blue-900);
+    --color-secondary-contrast-border: var(--blue-400);
+
+    --color-shadow: rgba(0, 0, 0, 0.24);
+    --color-scrim: rgba(0, 0, 0, 0.6);
+
+    /* ========================================
+     TYPOGRAPHY SCALE
+    ======================================== */
+    --fs-display-lg: 4.5rem;
+    --fs-display-md: 3.75rem;
+    --fs-display-sm: 3rem;
+
+    --fs-headline-lg: 2.75rem;
+    --fs-headline-md: 2.25rem;
+    --fs-headline-sm: 1.875rem;
+
+    --fs-title-lg: 1.5rem;
+    --fs-title-md: 1.25rem;
+    --fs-title-sm: 1.125rem;
+
+    --fs-body-lg: 1.0625rem;
+    --fs-body-md: 1rem;
+    --fs-body-sm: 0.875rem;
+
+    --fs-label-lg: 0.9375rem;
+    --fs-label-md: 0.8125rem;
+    --fs-label-sm: 0.75rem;
+
+    --lh-tight: 1.1;
+    --lh-heading: 1.2;
+    --lh-body: 1.5;
+    --lh-relaxed: 1.7;
+
+    --fw-regular: 400;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-extrabold: 800;
+    --fw-black: 900;
+
+    /* ========================================
+     SPACING
+    ======================================== */
+    --space-0: 0;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+    --space-32: 8rem;
+
+    /* ========================================
+     RADIUS
+    ======================================== */
+    --radius-xs: 0.25rem;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-2xl: 2rem;
+    --radius-full: 999px;
+
+    /* ========================================
+     SHADOW
+    ======================================== */
+    --shadow-1: 0 1px 2px rgba(2, 24, 46, 0.08), 0 1px 3px rgba(2, 24, 46, 0.12);
+    --shadow-2: 0 4px 10px rgba(2, 24, 46, 0.10), 0 2px 6px rgba(2, 24, 46, 0.08);
+    --shadow-3: 0 10px 24px rgba(2, 24, 46, 0.14), 0 4px 12px rgba(2, 24, 46, 0.10);
+
+    /* ========================================
+     BORDER
+    ======================================== */
+    --border-1: 1px;
+    --border-2: 2px;
+    --border-3: 3px;
+
+    /* ========================================
+     Z-INDEX
+    ======================================== */
+    --z-base: 0;
+    --z-raised: 10;
+    --z-sticky: 100;
+    --z-dropdown: 200;
+    --z-overlay: 300;
+    --z-modal: 400;
+    --z-toast: 500;
+
+    /* ========================================
+     LAYOUT
+    ======================================== */
+    --container-xs: 36rem;
+    --container-sm: 48rem;
+    --container-md: 64rem;
+    --container-lg: 75rem;
+    --container-xl: 90rem;
+
+    --header-height: 5rem;
+    --hero-first-view-min-height: calc(100vh - var(--header-height));
+    --hero-visual-min-height: calc((var(--space-20) * 4) + var(--space-8));
+    --local-nav-top-offset: var(--header-height);
+    --local-panel-scroll-offset: calc(var(--header-height) + var(--space-12));
+    --section-padding-y: 6rem;
+    --section-padding-x: 2.5rem;
+
+    /* ========================================
+     MOTION
+    ======================================== */
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+    --ease-emphasized: cubic-bezier(0.05, 0.7, 0.1, 1);
+    --duration-fast: 120ms;
+    --duration-medium: 220ms;
+    --duration-slow: 320ms;
+}
